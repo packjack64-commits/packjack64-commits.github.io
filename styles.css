@@ -28,7 +28,7 @@ html, body {
   /* Dark layer on top of the cover so the title is readable */
   background-image:
     linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)),
-    url("images/cover.jpg");
+    url("cover.jpg");
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
