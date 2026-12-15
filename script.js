@@ -6,65 +6,65 @@
 
 // 1. Noah and Trell walk the block
 const streetWalk = [
-  { src: "videos/clip01a.mp4", caption: "Another night of content." },
-  { src: "videos/clip01b.mp4", caption: "Everything is footage." },
-  { src: "videos/clip02.mp4",  caption: "He only needed one good clip." },
-  { src: "videos/clip03.mp4",  caption: "Then someone noticed them." }
+  { src: "clip01a.mp4", caption: "Another night of content." },
+  { src: "clip01b.mp4", caption: "Everything is footage." },
+  { src: "clip02.mp4",  caption: "He only needed one good clip." },
+  { src: "clip03.mp4",  caption: "Then someone noticed them." }
 ];
 
 // 2. The question goes too far
 const streetQuestion = [
-  { src: "videos/clip04a.mp4", caption: "Say something awful. Keep rolling." },
-  { src: "videos/clip05a.mp4", caption: "That one made the cut." }
+  { src: "clip04a.mp4", caption: "Say something awful. Keep rolling." },
+  { src: "clip05a.mp4", caption: "That one made the cut." }
 ];
 
 // 3. The reaction
 const streetReaction = [
-  { src: "videos/clip04b.mp4", caption: "Everybody has a limit." },
-  { src: "videos/clip05b.mp4", caption: "Did you get that?" }
+  { src: "clip04b.mp4", caption: "Everybody has a limit." },
+  { src: "clip05b.mp4", caption: "Did you get that?" }
 ];
 
 // 4. The confrontation
 const streetFight = [
-  { src: "videos/clip06.mp4", caption: "Somebody was watching." },
-  { src: "videos/clip07.mp4", caption: "Nobody put the camera down." }
+  { src: "clip06.mp4", caption: "Somebody was watching." },
+  { src: "clip07.mp4", caption: "Nobody put the camera down." }
 ];
 
 // 5. The walk to the house
 const walkToHouse = [
-  { src: "videos/clip08.mp4",  caption: "They should have gone home." },
-  { src: "videos/clip01c.mp4", caption: "Something was already wrong." }
+  { src: "clip08.mp4",  caption: "They should have gone home." },
+  { src: "clip01c.mp4", caption: "Something was already wrong." }
 ];
 
 // ---------- ACT 2: THE HOUSE ----------
 
 // 6. Freddy lets them in
 const theDoor = [
-  { src: "videos/clip14a.mp4", caption: "You're gonna love this initiation." },
-  { src: "videos/clip14b.mp4", caption: "Bring the camera." }
+  { src: "clip14a.mp4", caption: "You're gonna love this initiation." },
+  { src: "clip14b.mp4", caption: "Bring the camera." }
 ];
 
 // 7. The basement
 const initiation = [
-  { src: "videos/clip11a.mp4", caption: "Answer. Then drink." },
-  { src: "videos/clip11b.mp4", caption: "Until you physically can't." },
-  { src: "videos/clip12a.mp4", caption: "No one was allowed to stop." },
-  { src: "videos/clip12b.mp4", caption: "They stood in silence." }
+  { src: "clip11a.mp4", caption: "Answer. Then drink." },
+  { src: "clip11b.mp4", caption: "Until you physically can't." },
+  { src: "clip12a.mp4", caption: "No one was allowed to stop." },
+  { src: "clip12b.mp4", caption: "They stood in silence." }
 ];
 
 // ---------- ACT 3: THE AFTERMATH ----------
 
 // 8. Trell finds out
 const discovery = [
-  { src: "videos/clip15.mp4",  caption: "He heard it through the door." },
-  { src: "videos/clip16a.mp4", caption: "He saw what they did." }
+  { src: "clip15.mp4",  caption: "He heard it through the door." },
+  { src: "clip16a.mp4", caption: "He saw what they did." }
 ];
 
 // 9. The ending
 const aftermath = [
-  { src: "videos/clip13.mp4",  caption: "Noah never got up." },
-  { src: "videos/clip16b.mp4", caption: "Nobody called anyone." },
-  { src: "videos/clip10.mp4",  caption: "They let him walk." }
+  { src: "clip13.mp4",  caption: "Noah never got up." },
+  { src: "clip16b.mp4", caption: "Nobody called anyone." },
+  { src: "clip10.mp4",  caption: "They let him walk." }
 ];
 
 // The order the story plays in
@@ -82,10 +82,10 @@ const story = [
 
 // Music: one random track plays under the whole video
 const musicTracks = [
-  "sounds/music01.mp3",
-  "sounds/music02.mp3",
-  "sounds/music03.mp3",
-  "sounds/music04.mp3"
+  "music01.mp3",
+  "music02.mp3",
+  "music03.mp3",
+  "music04.mp3"
 ];
 
 const titleOverlay = document.getElementById("titleOverlay");
